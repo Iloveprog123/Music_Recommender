@@ -1,0 +1,339 @@
+body {
+  font-family: "Inter", sans-serif;
+  background: #f7f9fc;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #1db954;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #333;
+  margin-top: 40px;
+  margin-bottom: 10px;
+}
+
+/* 🔍 SEARCH BAR */
+.search-bar {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.search-bar input {
+  padding: 10px 15px;
+  font-size: 1rem;
+  width: 320px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.search-bar button {
+  background-color: #1db954;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.search-bar button:hover {
+  background-color: #17a24c;
+}
+
+/* 🎛️ UNIFIED ACTION BOX STYLING */
+.add-song-box,
+.top-rated-box,
+.above-average-box,
+.playlist-box {
+  background-color: #fff;
+  font-weight: 700;
+  border-radius: 10px;
+  width: 300px;
+  margin: 0 auto 25px auto;
+  padding: 15px;
+  cursor: pointer;
+  transition: all 0.3s;
+  border: 2px solid;
+  text-align: center;
+}
+
+/* 🎶 Individual Colors + Hover Effects */
+.add-song-box {
+  color: #1db954;
+  border-color: #1db954;
+}
+.add-song-box:hover {
+  background-color: #1db954;
+  color: white;
+  transform: scale(1.03);
+}
+
+.top-rated-box {
+  color: #3498db;
+  border-color: #3498db;
+}
+.top-rated-box:hover {
+  background-color: #3498db;
+  color: white;
+  transform: scale(1.03);
+}
+
+.above-average-box {
+  color: #e67e22;
+  border-color: #e67e22;
+}
+.above-average-box:hover {
+  background-color: #e67e22;
+  color: white;
+  transform: scale(1.03);
+}
+
+.playlist-box {
+  color: #9b59b6;
+  border-color: #9b59b6;
+}
+.playlist-box:hover {
+  background-color: #9b59b6;
+  color: white;
+  transform: scale(1.03);
+}
+
+/* ⭐ Top Songs Section */
+.top-songs-section {
+  background: #f4f8ff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 80%;
+  margin: 0 auto 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.top-songs-section h2 {
+  color: #3498db;
+}
+
+.top-songs-section ul {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.top-songs-section li {
+  padding: 8px 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* 🎓 ABOVE-AVERAGE ARTISTS SECTION */
+.above-avg-section {
+  background: #fffaf3;
+  border-radius: 12px;
+  padding: 20px;
+  width: 80%;
+  margin: 0 auto 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.above-avg-section h2 {
+  color: #e67e22;
+}
+
+.above-avg-section ul {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.above-avg-section li {
+  padding: 8px 0;
+  font-size: 1.05rem;
+  color: #333;
+}
+
+/* 🪟 MODAL STYLES */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.modal-content input {
+  width: 90%;
+  padding: 8px;
+  margin: 6px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.modal-buttons {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.modal-buttons button {
+  background-color: #1db954;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.modal-buttons .cancel-btn {
+  background-color: #999;
+}
+
+.modal-buttons button:hover {
+  opacity: 0.9;
+}
+
+/* 🎵 SONG LIST */
+.song-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.song-card h3 {
+  color: #1db954;
+  margin-bottom: 8px;
+}
+
+.song-actions {
+  margin-bottom: 10px;
+}
+
+.song-actions button {
+  background-color: #1db954;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin-right: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.song-actions button:hover {
+  background-color: #159442;
+}
+
+/* 💬 REVIEWS */
+.reviews {
+  background-color: #f4f8f6;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+.review-card {
+  background: #fff;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin: 8px 0;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.review-date {
+  display: block;
+  color: #666;
+  font-size: 0.85rem;
+  margin-top: 3px;
+}
+
+/* 📋 REVIEW FORM */
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.form input {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 180px;
+}
+
+.form button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background-color: #2c82c9;
+}
+
+p {
+  color: #444;
+}
+
+/* 🎵 PLAYLIST DISPLAY SECTION */
+.playlist-section {
+  background: #faf7ff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 80%;
+  margin: 0 auto 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.playlist-section h2 {
+  color: #9b59b6;
+}
+
+.playlist-section ul {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.playlist-section li {
+  padding: 8px 0;
+  font-size: 1.05rem;
+  color: #333;
+}
